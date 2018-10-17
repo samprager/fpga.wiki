@@ -8,9 +8,12 @@ This is normal text
 
 ### git commands
 
+navigate to path: ~/Projects/fpga-v2017$
+
 ```
 git add .
 git commit -a -m "put your message here"
 git pull
 git push origin rfnoc-devel
 ```
+
