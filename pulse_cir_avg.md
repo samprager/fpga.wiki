@@ -1,5 +1,5 @@
 # Response from SP:
-Sarina, I have moved this to the Issues tab and opened a new issue. I will post the explanation/ fix there. That way we can keep issues in one place.
+Sarina, I have moved this to the Issues tab and opened a new issue. I will post the explanation/ fix there. That way we can keep issues in one place. [here is the link](https://github.com/samprager/fpga/issues/2)
 
 Try and keep the wiki open for notes, general questions, etc rather than specific issues
 
