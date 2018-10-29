@@ -2,7 +2,7 @@
 # Issue 10/28/18
 ###  Vivado cannot find/locate variables from noc_block_pulse_cir_avg.v file. Thus, the simulation window shows all signals as invalid or empty -- no waveform is generated. 
 
-`start_gui
+```start_gui
 open_project project_3.xpr
 open_project project_3.xpr
 Scanning sources...
@@ -1106,4 +1106,4 @@ source chdr_crossbar_nxn.tcl
 INFO: [USF-XSim-96] XSim completed. Design snapshot 'chdr_crossbar_nxn_behav' loaded.
 INFO: [USF-XSim-97] XSim simulation ran for 1000ns
 launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 6373.672 ; gain = 0.000 ; free physical = 4362 ; free virtual = 39513
-`
+```
