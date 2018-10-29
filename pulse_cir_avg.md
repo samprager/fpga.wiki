@@ -1,3 +1,6 @@
+solution to waveform error: top file incorrectly specified
+* 
+
 # Response from SP:
 Sarina, I have moved this to the Issues tab and opened a new issue. I will post the explanation/ fix there. That way we can keep issues in one place. [here is the link](https://github.com/samprager/fpga/issues/2). My comments/solution are at the bottom of the page.
 
