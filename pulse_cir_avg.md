@@ -1,8 +1,14 @@
 # Response from SP:
 Sarina, I have moved this to the Issues tab and opened a new issue. I will post the explanation/ fix there. That way we can keep issues in one place. [here is the link](https://github.com/samprager/fpga/issues/2)
 
-Try and keep the wiki open for notes, general questions, etc rather than specific issues
+Try and keep the wiki open for notes, general questions, etc rather than specific issues.
 
+### Debugging Simulations
+Also, another note for debugging these kind of issues -- the Vivado errors are normally pretty useless. It will usually tell you to see some sort of log file for more information." I recommend looking at that log file as that is where you'll find actual detail of the error. 
+
+For example, the simulation log file for this project will always be in **/home/radar/Projects/fpga-v2017/usrp3/top/x300/build-X300_RFNOC_PULSECIRAVG/project_3/project_3.sim/sim_1/behav/xsim/xvlog.log**
+
+I suggest opening this file in atom as a first step for debugging. It will usually show you the exact line of code causing the error.
 
 # Issue 10/28/18
 ###  Vivado cannot find/locate variables from noc_block_pulse_cir_avg.v file. Thus, the simulation window shows all signals as invalid or empty -- no waveform is generated. 
