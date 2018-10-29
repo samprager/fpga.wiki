@@ -1,3 +1,8 @@
+# Response from SP:
+Sarina, I have moved this to the Issues tab and opened a new issue. I will post the explanation/ fix there. That way we can keep issues in one place.
+
+Try and keep the wiki open for notes, general questions, etc rather than specific issues
+
 
 # Issue 10/28/18
 ###  Vivado cannot find/locate variables from noc_block_pulse_cir_avg.v file. Thus, the simulation window shows all signals as invalid or empty -- no waveform is generated. 
